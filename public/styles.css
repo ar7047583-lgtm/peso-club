@@ -1,0 +1,146 @@
+
+/* ================= VARIABLES ================= */
+:root {
+    --color-black: #0f0f0f;
+    --color-gray: #666;
+    --color-light: #f5f5f5;
+}
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-black);
+}
+
+/* ================= UTILIDADES ================= */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.center {
+    text-align: center;
+}
+
+.section {
+    padding: 120px 0;
+}
+
+.tag {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    color: var(--color-gray);
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--color-black);
+}
+
+/* Botón navbar */
+.btn-outline {
+    border: 1px solid var(--color-black);
+    padding: 8px 18px;
+    border-radius: 30px;
+}
+
+.btn-outline:hover {
+    background: var(--color-black);
+    color: white;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, white, var(--color-light));
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-logo {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 4rem;
+}
+
+.hero-subtitle {
+    color: var(--color-gray);
+    margin-top: 10px;
+}
+
+.scroll {
+    display: block;
+    margin-top: 40px;
+    font-size: 2rem;
+}
+
+/* ================= ABOUT ================= */
+.text {
+    margin-top: 15px;
+    color: var(--color-gray);
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 2rem;
+}
+
+/* ================= BOTONES ================= */
+.btn-primary {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: var(--color-black);
+    color: white;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    opacity: 0.8;
+}
